@@ -1,0 +1,37 @@
+ .phone{
+    width: 150px;
+    height: 150px;
+} 
+
+
+.price1 {
+color:rgb(233, 27, 27);
+
+}
+
+.price2 {
+color:rgb(4, 148, 4)
+
+}
+ 
+.table{/*خطا*/
+
+    width: 100% ;
+    text-align: right ;
+    border-collapse: collapse ;
+
+}
+
+.th,td {
+
+    border: 1px solid red;
+    padding: 16px;
+
+}
+ 
+.phone {
+
+    
+}
+
+
